@@ -46,6 +46,7 @@ namespace Microsoft.Graph.Models
             return mappingValue switch
             {
                 "#microsoft.graph.printerCreateOperation" => new global::Microsoft.Graph.Models.PrinterCreateOperation(),
+                "#microsoft.graph.pullPrintPrinterCreateOperation" => new global::Microsoft.Graph.Models.PullPrintPrinterCreateOperation(),
                 _ => new global::Microsoft.Graph.Models.PrintOperation(),
             };
         }
