@@ -5,6 +5,7 @@ using Microsoft.Graph.Models;
 using Microsoft.Graph.Print.Connectors;
 using Microsoft.Graph.Print.Operations;
 using Microsoft.Graph.Print.Printers;
+using Microsoft.Graph.Print.PullPrintPrinters;
 using Microsoft.Graph.Print.Services;
 using Microsoft.Graph.Print.Shares;
 using Microsoft.Graph.Print.TaskDefinitions;
@@ -38,6 +39,11 @@ namespace Microsoft.Graph.Print
         public global::Microsoft.Graph.Print.Printers.PrintersRequestBuilder Printers
         {
             get => new global::Microsoft.Graph.Print.Printers.PrintersRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to manage the pullPrintPrinters property of the microsoft.graph.print entity.</summary>
+        public global::Microsoft.Graph.Print.PullPrintPrinters.PullPrintPrintersRequestBuilder PullPrintPrinters
+        {
+            get => new global::Microsoft.Graph.Print.PullPrintPrinters.PullPrintPrintersRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Provides operations to manage the services property of the microsoft.graph.print entity.</summary>
         public global::Microsoft.Graph.Print.Services.ServicesRequestBuilder Services

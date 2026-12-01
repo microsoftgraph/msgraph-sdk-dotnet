@@ -46,6 +46,38 @@ namespace Microsoft.Graph.Models
             get { return BackingStore?.Get<DateTimeOffset?>("lastSeenDateTime"); }
             set { BackingStore?.Set("lastSeenDateTime", value); }
         }
+        /// <summary>The printerProvidedReleaseSupport property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport? PrinterProvidedReleaseSupport
+        {
+            get { return BackingStore?.Get<global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport?>("printerProvidedReleaseSupport"); }
+            set { BackingStore?.Set("printerProvidedReleaseSupport", value); }
+        }
+#nullable restore
+#else
+        public global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport PrinterProvidedReleaseSupport
+        {
+            get { return BackingStore?.Get<global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport>("printerProvidedReleaseSupport"); }
+            set { BackingStore?.Set("printerProvidedReleaseSupport", value); }
+        }
+#endif
+        /// <summary>The pull print printers that this printer is a member of.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.Models.PullPrintPrinter>? PullPrintPrinters
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.PullPrintPrinter>?>("pullPrintPrinters"); }
+            set { BackingStore?.Set("pullPrintPrinters", value); }
+        }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.Models.PullPrintPrinter> PullPrintPrinters
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.PullPrintPrinter>>("pullPrintPrinters"); }
+            set { BackingStore?.Set("pullPrintPrinters", value); }
+        }
+#endif
         /// <summary>The DateTimeOffset when the printer was registered. Read-only.</summary>
         public DateTimeOffset? RegisteredDateTime
         {
@@ -113,6 +145,8 @@ namespace Microsoft.Graph.Models
                 { "hasPhysicalDevice", n => { HasPhysicalDevice = n.GetBoolValue(); } },
                 { "isShared", n => { IsShared = n.GetBoolValue(); } },
                 { "lastSeenDateTime", n => { LastSeenDateTime = n.GetDateTimeOffsetValue(); } },
+                { "printerProvidedReleaseSupport", n => { PrinterProvidedReleaseSupport = n.GetObjectValue<global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport>(global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport.CreateFromDiscriminatorValue); } },
+                { "pullPrintPrinters", n => { PullPrintPrinters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PullPrintPrinter>(global::Microsoft.Graph.Models.PullPrintPrinter.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "registeredDateTime", n => { RegisteredDateTime = n.GetDateTimeOffsetValue(); } },
                 { "shares", n => { Shares = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PrinterShare>(global::Microsoft.Graph.Models.PrinterShare.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "taskTriggers", n => { TaskTriggers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintTaskTrigger>(global::Microsoft.Graph.Models.PrintTaskTrigger.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -130,6 +164,8 @@ namespace Microsoft.Graph.Models
             writer.WriteBoolValue("hasPhysicalDevice", HasPhysicalDevice);
             writer.WriteBoolValue("isShared", IsShared);
             writer.WriteDateTimeOffsetValue("lastSeenDateTime", LastSeenDateTime);
+            writer.WriteObjectValue<global::Microsoft.Graph.Models.PrinterProvidedReleaseSupport>("printerProvidedReleaseSupport", PrinterProvidedReleaseSupport);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PullPrintPrinter>("pullPrintPrinters", PullPrintPrinters);
             writer.WriteDateTimeOffsetValue("registeredDateTime", RegisteredDateTime);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PrinterShare>("shares", Shares);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintTaskTrigger>("taskTriggers", TaskTriggers);

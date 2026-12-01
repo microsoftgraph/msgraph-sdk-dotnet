@@ -60,6 +60,38 @@ namespace Microsoft.Graph.Models.IdentityGovernance
             set { BackingStore?.Set("insights", value); }
         }
 #endif
+        /// <summary>The lifecycle policies for guest users and agent identities.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>? LifecyclePolicies
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>?>("lifecyclePolicies"); }
+            set { BackingStore?.Set("lifecyclePolicies", value); }
+        }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy> LifecyclePolicies
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>>("lifecyclePolicies"); }
+            set { BackingStore?.Set("lifecyclePolicies", value); }
+        }
+#endif
+        /// <summary>The ordered lifecycle policy identifiers for each subject type.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration>? LifecyclePolicyPriorityConfigurations
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration>?>("lifecyclePolicyPriorityConfigurations"); }
+            set { BackingStore?.Set("lifecyclePolicyPriorityConfigurations", value); }
+        }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration> LifecyclePolicyPriorityConfigurations
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration>>("lifecyclePolicyPriorityConfigurations"); }
+            set { BackingStore?.Set("lifecyclePolicyPriorityConfigurations", value); }
+        }
+#endif
         /// <summary>The settings property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -145,6 +177,8 @@ namespace Microsoft.Graph.Models.IdentityGovernance
                 { "customTaskExtensions", n => { CustomTaskExtensions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.CustomTaskExtension>(global::Microsoft.Graph.Models.IdentityGovernance.CustomTaskExtension.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "deletedItems", n => { DeletedItems = n.GetObjectValue<global::Microsoft.Graph.Models.DeletedItemContainer>(global::Microsoft.Graph.Models.DeletedItemContainer.CreateFromDiscriminatorValue); } },
                 { "insights", n => { Insights = n.GetObjectValue<global::Microsoft.Graph.Models.IdentityGovernance.Insights>(global::Microsoft.Graph.Models.IdentityGovernance.Insights.CreateFromDiscriminatorValue); } },
+                { "lifecyclePolicies", n => { LifecyclePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>(global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "lifecyclePolicyPriorityConfigurations", n => { LifecyclePolicyPriorityConfigurations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration>(global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.Models.IdentityGovernance.LifecycleManagementSettings>(global::Microsoft.Graph.Models.IdentityGovernance.LifecycleManagementSettings.CreateFromDiscriminatorValue); } },
                 { "taskDefinitions", n => { TaskDefinitions = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.TaskDefinition>(global::Microsoft.Graph.Models.IdentityGovernance.TaskDefinition.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "workflowTemplates", n => { WorkflowTemplates = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.WorkflowTemplate>(global::Microsoft.Graph.Models.IdentityGovernance.WorkflowTemplate.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -162,6 +196,8 @@ namespace Microsoft.Graph.Models.IdentityGovernance
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.CustomTaskExtension>("customTaskExtensions", CustomTaskExtensions);
             writer.WriteObjectValue<global::Microsoft.Graph.Models.DeletedItemContainer>("deletedItems", DeletedItems);
             writer.WriteObjectValue<global::Microsoft.Graph.Models.IdentityGovernance.Insights>("insights", Insights);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>("lifecyclePolicies", LifecyclePolicies);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicyPriorityConfiguration>("lifecyclePolicyPriorityConfigurations", LifecyclePolicyPriorityConfigurations);
             writer.WriteObjectValue<global::Microsoft.Graph.Models.IdentityGovernance.LifecycleManagementSettings>("settings", Settings);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.TaskDefinition>("taskDefinitions", TaskDefinitions);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.Workflow>("workflows", Workflows);
