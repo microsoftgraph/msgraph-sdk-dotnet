@@ -12,7 +12,7 @@ namespace Microsoft.Graph.Models
     public partial class PrintJob : global::Microsoft.Graph.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The dateTimeOffset when the job was acknowledged. Read-only.</summary>
+        /// <summary>The date and time when the job was acknowledged. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
         public DateTimeOffset? AcknowledgedDateTime
         {
             get { return BackingStore?.Get<DateTimeOffset?>("acknowledgedDateTime"); }
@@ -50,7 +50,7 @@ namespace Microsoft.Graph.Models
             set { BackingStore?.Set("createdBy", value); }
         }
 #endif
-        /// <summary>The DateTimeOffset when the job was created. Read-only.</summary>
+        /// <summary>The date and time when the job was created. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
         public DateTimeOffset? CreatedDateTime
         {
             get { return BackingStore?.Get<DateTimeOffset?>("createdDateTime"); }
@@ -116,6 +116,12 @@ namespace Microsoft.Graph.Models
             set { BackingStore?.Set("redirectedTo", value); }
         }
 #endif
+        /// <summary>The date and time when the print job was released for printing. This property can be absent for jobs that aren&apos;t released. Read-only. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2024, is 2024-01-01T00:00:00Z.</summary>
+        public DateTimeOffset? ReleasedDateTime
+        {
+            get { return BackingStore?.Get<DateTimeOffset?>("releasedDateTime"); }
+            set { BackingStore?.Set("releasedDateTime", value); }
+        }
         /// <summary>The status property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -175,6 +181,7 @@ namespace Microsoft.Graph.Models
                 { "isFetchable", n => { IsFetchable = n.GetBoolValue(); } },
                 { "redirectedFrom", n => { RedirectedFrom = n.GetStringValue(); } },
                 { "redirectedTo", n => { RedirectedTo = n.GetStringValue(); } },
+                { "releasedDateTime", n => { ReleasedDateTime = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { Status = n.GetObjectValue<global::Microsoft.Graph.Models.PrintJobStatus>(global::Microsoft.Graph.Models.PrintJobStatus.CreateFromDiscriminatorValue); } },
                 { "tasks", n => { Tasks = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintTask>(global::Microsoft.Graph.Models.PrintTask.CreateFromDiscriminatorValue)?.AsList(); } },
             };
@@ -196,6 +203,7 @@ namespace Microsoft.Graph.Models
             writer.WriteBoolValue("isFetchable", IsFetchable);
             writer.WriteStringValue("redirectedFrom", RedirectedFrom);
             writer.WriteStringValue("redirectedTo", RedirectedTo);
+            writer.WriteDateTimeOffsetValue("releasedDateTime", ReleasedDateTime);
             writer.WriteObjectValue<global::Microsoft.Graph.Models.PrintJobStatus>("status", Status);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintTask>("tasks", Tasks);
         }

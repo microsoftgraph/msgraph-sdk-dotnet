@@ -43,6 +43,7 @@ using Microsoft.Graph.Me.InferenceClassification;
 using Microsoft.Graph.Me.Insights;
 using Microsoft.Graph.Me.JoinedTeams;
 using Microsoft.Graph.Me.LicenseDetails;
+using Microsoft.Graph.Me.Lifecycle;
 using Microsoft.Graph.Me.MailFolders;
 using Microsoft.Graph.Me.MailboxSettings;
 using Microsoft.Graph.Me.ManagedAppRegistrations;
@@ -50,6 +51,9 @@ using Microsoft.Graph.Me.ManagedDevices;
 using Microsoft.Graph.Me.Manager;
 using Microsoft.Graph.Me.MemberOf;
 using Microsoft.Graph.Me.Messages;
+using Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceAddSelfAsSponsor;
+using Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceAttest;
+using Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceRemoveSelfAsSponsor;
 using Microsoft.Graph.Me.Notes;
 using Microsoft.Graph.Me.Oauth2PermissionGrants;
 using Microsoft.Graph.Me.OnPremisesSyncBehavior;
@@ -311,6 +315,11 @@ namespace Microsoft.Graph.Me
         {
             get => new global::Microsoft.Graph.Me.LicenseDetails.LicenseDetailsRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>Provides operations to manage the lifecycle property of the microsoft.graph.user entity.</summary>
+        public global::Microsoft.Graph.Me.Lifecycle.LifecycleRequestBuilder Lifecycle
+        {
+            get => new global::Microsoft.Graph.Me.Lifecycle.LifecycleRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The mailboxSettings property</summary>
         public global::Microsoft.Graph.Me.MailboxSettings.MailboxSettingsRequestBuilder MailboxSettings
         {
@@ -345,6 +354,21 @@ namespace Microsoft.Graph.Me
         public global::Microsoft.Graph.Me.Messages.MessagesRequestBuilder Messages
         {
             get => new global::Microsoft.Graph.Me.Messages.MessagesRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to call the addSelfAsSponsor method.</summary>
+        public global::Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceAddSelfAsSponsor.MicrosoftGraphIdentityGovernanceAddSelfAsSponsorRequestBuilder MicrosoftGraphIdentityGovernanceAddSelfAsSponsor
+        {
+            get => new global::Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceAddSelfAsSponsor.MicrosoftGraphIdentityGovernanceAddSelfAsSponsorRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to call the attest method.</summary>
+        public global::Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceAttest.MicrosoftGraphIdentityGovernanceAttestRequestBuilder MicrosoftGraphIdentityGovernanceAttest
+        {
+            get => new global::Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceAttest.MicrosoftGraphIdentityGovernanceAttestRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to call the removeSelfAsSponsor method.</summary>
+        public global::Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceRemoveSelfAsSponsor.MicrosoftGraphIdentityGovernanceRemoveSelfAsSponsorRequestBuilder MicrosoftGraphIdentityGovernanceRemoveSelfAsSponsor
+        {
+            get => new global::Microsoft.Graph.Me.MicrosoftGraphIdentityGovernanceRemoveSelfAsSponsor.MicrosoftGraphIdentityGovernanceRemoveSelfAsSponsorRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Provides operations to manage the notes property of the microsoft.graph.user entity.</summary>
         public global::Microsoft.Graph.Me.Notes.NotesRequestBuilder Notes

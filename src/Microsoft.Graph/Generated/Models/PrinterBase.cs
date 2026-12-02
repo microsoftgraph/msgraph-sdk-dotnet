@@ -159,6 +159,7 @@ namespace Microsoft.Graph.Models
             {
                 "#microsoft.graph.printer" => new global::Microsoft.Graph.Models.Printer(),
                 "#microsoft.graph.printerShare" => new global::Microsoft.Graph.Models.PrinterShare(),
+                "#microsoft.graph.pullPrintPrinter" => new global::Microsoft.Graph.Models.PullPrintPrinter(),
                 _ => new global::Microsoft.Graph.Models.PrinterBase(),
             };
         }

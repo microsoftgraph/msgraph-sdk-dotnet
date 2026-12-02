@@ -11,6 +11,7 @@ using Microsoft.Graph.Me.Messages.Item.Move;
 using Microsoft.Graph.Me.Messages.Item.PermanentDelete;
 using Microsoft.Graph.Me.Messages.Item.Reply;
 using Microsoft.Graph.Me.Messages.Item.ReplyAll;
+using Microsoft.Graph.Me.Messages.Item.ReportMessage;
 using Microsoft.Graph.Me.Messages.Item.Send;
 using Microsoft.Graph.Me.Messages.Item.Value;
 using Microsoft.Graph.Models.ODataErrors;
@@ -90,6 +91,11 @@ namespace Microsoft.Graph.Me.Messages.Item
         public global::Microsoft.Graph.Me.Messages.Item.ReplyAll.ReplyAllRequestBuilder ReplyAll
         {
             get => new global::Microsoft.Graph.Me.Messages.Item.ReplyAll.ReplyAllRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to call the reportMessage method.</summary>
+        public global::Microsoft.Graph.Me.Messages.Item.ReportMessage.ReportMessageRequestBuilder ReportMessage
+        {
+            get => new global::Microsoft.Graph.Me.Messages.Item.ReportMessage.ReportMessageRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Provides operations to call the send method.</summary>
         public global::Microsoft.Graph.Me.Messages.Item.Send.SendRequestBuilder Send
