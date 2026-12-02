@@ -19,7 +19,9 @@ using Microsoft.Graph.ServicePrincipals.Item.FederatedIdentityCredentialsWithNam
 using Microsoft.Graph.ServicePrincipals.Item.GetMemberGroups;
 using Microsoft.Graph.ServicePrincipals.Item.GetMemberObjects;
 using Microsoft.Graph.ServicePrincipals.Item.HomeRealmDiscoveryPolicies;
+using Microsoft.Graph.ServicePrincipals.Item.Lifecycle;
 using Microsoft.Graph.ServicePrincipals.Item.MemberOf;
+using Microsoft.Graph.ServicePrincipals.Item.MicrosoftGraphIdentityGovernanceAttest;
 using Microsoft.Graph.ServicePrincipals.Item.Oauth2PermissionGrants;
 using Microsoft.Graph.ServicePrincipals.Item.OwnedObjects;
 using Microsoft.Graph.ServicePrincipals.Item.Owners;
@@ -127,10 +129,20 @@ namespace Microsoft.Graph.ServicePrincipals.Item
         {
             get => new global::Microsoft.Graph.ServicePrincipals.Item.HomeRealmDiscoveryPolicies.HomeRealmDiscoveryPoliciesRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>Provides operations to manage the lifecycle property of the microsoft.graph.servicePrincipal entity.</summary>
+        public global::Microsoft.Graph.ServicePrincipals.Item.Lifecycle.LifecycleRequestBuilder Lifecycle
+        {
+            get => new global::Microsoft.Graph.ServicePrincipals.Item.Lifecycle.LifecycleRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>Provides operations to manage the memberOf property of the microsoft.graph.servicePrincipal entity.</summary>
         public global::Microsoft.Graph.ServicePrincipals.Item.MemberOf.MemberOfRequestBuilder MemberOf
         {
             get => new global::Microsoft.Graph.ServicePrincipals.Item.MemberOf.MemberOfRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to call the attest method.</summary>
+        public global::Microsoft.Graph.ServicePrincipals.Item.MicrosoftGraphIdentityGovernanceAttest.MicrosoftGraphIdentityGovernanceAttestRequestBuilder MicrosoftGraphIdentityGovernanceAttest
+        {
+            get => new global::Microsoft.Graph.ServicePrincipals.Item.MicrosoftGraphIdentityGovernanceAttest.MicrosoftGraphIdentityGovernanceAttestRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Provides operations to manage the oauth2PermissionGrants property of the microsoft.graph.servicePrincipal entity.</summary>
         public global::Microsoft.Graph.ServicePrincipals.Item.Oauth2PermissionGrants.Oauth2PermissionGrantsRequestBuilder Oauth2PermissionGrants

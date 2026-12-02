@@ -13,13 +13,17 @@ namespace Microsoft.Graph.Models.IdentityGovernance
         #pragma warning disable CS1591
         User = 1,
         #pragma warning restore CS1591
+        [EnumMember(Value = "agentIdentity")]
+        #pragma warning disable CS1591
+        AgentIdentity = 2,
+        #pragma warning restore CS1591
         [EnumMember(Value = "unknownFutureValue")]
         #pragma warning disable CS1591
-        UnknownFutureValue = 2,
+        UnknownFutureValue = 4,
         #pragma warning restore CS1591
         [EnumMember(Value = "provisioningObject")]
         #pragma warning disable CS1591
-        ProvisioningObject = 4,
+        ProvisioningObject = 8,
         #pragma warning restore CS1591
     }
 }

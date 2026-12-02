@@ -35,7 +35,7 @@ namespace Microsoft.Graph.Security.DataSecurityAndGovernance.SensitivityLabels.I
         {
         }
         /// <summary>
-        /// Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions.
+        /// Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions. Before calling this API, ensure that your organization meets the following requirements:
         /// Find more info here <see href="https://learn.microsoft.com/graph/api/usagerightsincluded-get?view=graph-rest-1.0" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.Models.UsageRightsIncluded"/></returns>
@@ -59,7 +59,7 @@ namespace Microsoft.Graph.Security.DataSecurityAndGovernance.SensitivityLabels.I
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.Models.UsageRightsIncluded>(requestInfo, global::Microsoft.Graph.Models.UsageRightsIncluded.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions.
+        /// Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions. Before calling this API, ensure that your organization meets the following requirements:
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -87,7 +87,7 @@ namespace Microsoft.Graph.Security.DataSecurityAndGovernance.SensitivityLabels.I
             return new global::Microsoft.Graph.Security.DataSecurityAndGovernance.SensitivityLabels.Item.Rights.RightsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions.
+        /// Get the usage rights granted to the calling user for a specific sensitivity label that has admin-defined permissions. Before calling this API, ensure that your organization meets the following requirements:
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class RightsRequestBuilderGetQueryParameters 

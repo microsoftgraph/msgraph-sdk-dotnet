@@ -35,7 +35,7 @@ namespace Microsoft.Graph.Me.DataSecurityAndGovernance.SensitivityLabels.Item.Su
         {
         }
         /// <summary>
-        /// Computes the rights and inheritance for sensitivity labels based on the input content and labels.
+        /// Computes the rights and inheritance for sensitivity labels based on the input content and labels. Before calling this API, ensure that your organization meets the following requirements:
         /// Find more info here <see href="https://learn.microsoft.com/graph/api/sensitivitylabel-computerightsandinheritance?view=graph-rest-1.0" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.Models.ComputeRightsAndInheritanceResult"/></returns>
@@ -61,7 +61,7 @@ namespace Microsoft.Graph.Me.DataSecurityAndGovernance.SensitivityLabels.Item.Su
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.Models.ComputeRightsAndInheritanceResult>(requestInfo, global::Microsoft.Graph.Models.ComputeRightsAndInheritanceResult.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Computes the rights and inheritance for sensitivity labels based on the input content and labels.
+        /// Computes the rights and inheritance for sensitivity labels based on the input content and labels. Before calling this API, ensure that your organization meets the following requirements:
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

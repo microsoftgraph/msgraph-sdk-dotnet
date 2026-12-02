@@ -85,6 +85,22 @@ namespace Microsoft.Graph.Models
             set { BackingStore?.Set("printers", value); }
         }
 #endif
+        /// <summary>The list of pull print printers registered in the tenant.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.Models.PullPrintPrinter>? PullPrintPrinters
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.PullPrintPrinter>?>("pullPrintPrinters"); }
+            set { BackingStore?.Set("pullPrintPrinters", value); }
+        }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.Models.PullPrintPrinter> PullPrintPrinters
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.PullPrintPrinter>>("pullPrintPrinters"); }
+            set { BackingStore?.Set("pullPrintPrinters", value); }
+        }
+#endif
         /// <summary>The list of available Universal Print service endpoints.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -179,6 +195,7 @@ namespace Microsoft.Graph.Models
                 { "@odata.type", n => { OdataType = n.GetStringValue(); } },
                 { "operations", n => { Operations = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintOperation>(global::Microsoft.Graph.Models.PrintOperation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "printers", n => { Printers = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.Printer>(global::Microsoft.Graph.Models.Printer.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "pullPrintPrinters", n => { PullPrintPrinters = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PullPrintPrinter>(global::Microsoft.Graph.Models.PullPrintPrinter.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "services", n => { Services = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintService>(global::Microsoft.Graph.Models.PrintService.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "settings", n => { Settings = n.GetObjectValue<global::Microsoft.Graph.Models.PrintSettings>(global::Microsoft.Graph.Models.PrintSettings.CreateFromDiscriminatorValue); } },
                 { "shares", n => { Shares = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.PrinterShare>(global::Microsoft.Graph.Models.PrinterShare.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -196,6 +213,7 @@ namespace Microsoft.Graph.Models
             writer.WriteStringValue("@odata.type", OdataType);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintOperation>("operations", Operations);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.Printer>("printers", Printers);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PullPrintPrinter>("pullPrintPrinters", PullPrintPrinters);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PrintService>("services", Services);
             writer.WriteObjectValue<global::Microsoft.Graph.Models.PrintSettings>("settings", Settings);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.PrinterShare>("shares", Shares);
