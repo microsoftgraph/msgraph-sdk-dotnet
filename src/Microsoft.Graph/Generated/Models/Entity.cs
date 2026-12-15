@@ -121,6 +121,7 @@ namespace Microsoft.Graph.Models
                 "#microsoft.graph.agentIdentity" => new global::Microsoft.Graph.Models.AgentIdentity(),
                 "#microsoft.graph.agentIdentityBlueprint" => new global::Microsoft.Graph.Models.AgentIdentityBlueprint(),
                 "#microsoft.graph.agentIdentityBlueprintPrincipal" => new global::Microsoft.Graph.Models.AgentIdentityBlueprintPrincipal(),
+                "#microsoft.graph.agentRegistration" => new global::Microsoft.Graph.Models.AgentRegistration(),
                 "#microsoft.graph.agentUser" => new global::Microsoft.Graph.Models.AgentUser(),
                 "#microsoft.graph.agreement" => new global::Microsoft.Graph.Models.Agreement(),
                 "#microsoft.graph.agreementAcceptance" => new global::Microsoft.Graph.Models.AgreementAcceptance(),

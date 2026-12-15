@@ -410,6 +410,22 @@ namespace Microsoft.Graph.Models
             set { BackingStore?.Set("mail", value); }
         }
 #endif
+        /// <summary>The mailboxId property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? MailboxId
+        {
+            get { return BackingStore?.Get<string?>("mailboxId"); }
+            set { BackingStore?.Set("mailboxId", value); }
+        }
+#nullable restore
+#else
+        public string MailboxId
+        {
+            get { return BackingStore?.Get<string>("mailboxId"); }
+            set { BackingStore?.Set("mailboxId", value); }
+        }
+#endif
         /// <summary>Specifies whether the group is mail-enabled. Required. Returned by default. Supports $filter (eq, ne, not).</summary>
         public bool? MailEnabled
         {
@@ -1116,6 +1132,7 @@ namespace Microsoft.Graph.Models
                 { "mail", n => { Mail = n.GetStringValue(); } },
                 { "mailEnabled", n => { MailEnabled = n.GetBoolValue(); } },
                 { "mailNickname", n => { MailNickname = n.GetStringValue(); } },
+                { "mailboxId", n => { MailboxId = n.GetStringValue(); } },
                 { "memberOf", n => { MemberOf = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.DirectoryObject>(global::Microsoft.Graph.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "members", n => { Members = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.DirectoryObject>(global::Microsoft.Graph.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "membersWithLicenseErrors", n => { MembersWithLicenseErrors = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.DirectoryObject>(global::Microsoft.Graph.Models.DirectoryObject.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -1203,6 +1220,7 @@ namespace Microsoft.Graph.Models
             writer.WriteBoolValue("isSubscribedByMail", IsSubscribedByMail);
             writer.WriteObjectValue<global::Microsoft.Graph.Models.LicenseProcessingState>("licenseProcessingState", LicenseProcessingState);
             writer.WriteStringValue("mail", Mail);
+            writer.WriteStringValue("mailboxId", MailboxId);
             writer.WriteBoolValue("mailEnabled", MailEnabled);
             writer.WriteStringValue("mailNickname", MailNickname);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.DirectoryObject>("memberOf", MemberOf);

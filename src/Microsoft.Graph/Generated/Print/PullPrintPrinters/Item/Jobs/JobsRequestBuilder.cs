@@ -66,7 +66,8 @@ namespace Microsoft.Graph.Print.PullPrintPrinters.Item.Jobs
         {
         }
         /// <summary>
-        /// The list of jobs that are queued for printing by the printer/printerShare.
+        /// Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.
+        /// Find more info here <see href="https://learn.microsoft.com/graph/api/pullprintprinter-list-jobs?view=graph-rest-1.0" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.Models.PrintJobCollectionResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -114,7 +115,7 @@ namespace Microsoft.Graph.Print.PullPrintPrinters.Item.Jobs
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.Models.PrintJob>(requestInfo, global::Microsoft.Graph.Models.PrintJob.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The list of jobs that are queued for printing by the printer/printerShare.
+        /// Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -164,7 +165,7 @@ namespace Microsoft.Graph.Print.PullPrintPrinters.Item.Jobs
             return new global::Microsoft.Graph.Print.PullPrintPrinters.Item.Jobs.JobsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The list of jobs that are queued for printing by the printer/printerShare.
+        /// Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class JobsRequestBuilderGetQueryParameters 
