@@ -88,7 +88,7 @@ namespace Microsoft.Graph.Storage.FileStorage.ContainerTypeRegistrations.Item
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.Models.FileStorageContainerTypeRegistration>(requestInfo, global::Microsoft.Graph.Models.FileStorageContainerTypeRegistration.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create or replace a fileStorageContainerTypeRegistration object. This method registers a fileStorageContainerType in the tenant.  For standard containers, billing must be valid for the registration to complete successfully. Settings can&apos;t be modified during registration.
+        /// Create or replace a fileStorageContainerTypeRegistration object. This method registers a fileStorageContainerType in the tenant.  For container type registration and application permission grant limits, see SharePoint Embedded limits. For standard containers, billing must be valid for the registration to complete successfully. Settings can&apos;t be modified during registration.
         /// Find more info here <see href="https://learn.microsoft.com/graph/api/filestorage-post-containertyperegistrations?view=graph-rest-1.0" />
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.Models.FileStorageContainerTypeRegistration"/></returns>
@@ -152,7 +152,7 @@ namespace Microsoft.Graph.Storage.FileStorage.ContainerTypeRegistrations.Item
             return requestInfo;
         }
         /// <summary>
-        /// Create or replace a fileStorageContainerTypeRegistration object. This method registers a fileStorageContainerType in the tenant.  For standard containers, billing must be valid for the registration to complete successfully. Settings can&apos;t be modified during registration.
+        /// Create or replace a fileStorageContainerTypeRegistration object. This method registers a fileStorageContainerType in the tenant.  For container type registration and application permission grant limits, see SharePoint Embedded limits. For standard containers, billing must be valid for the registration to complete successfully. Settings can&apos;t be modified during registration.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -108684,6 +108684,22 @@ Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.wipeManagedAppRegistra
 Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.wipeManagedAppRegistrationsByDeviceTagRequestBuilder::|public|PostAsync(body:global.Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.WipeManagedAppRegistrationsByDeviceTagPostRequestBody; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>; cancellationToken?:CancellationToken):void
 Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.wipeManagedAppRegistrationsByDeviceTagRequestBuilder::|public|ToPostRequestInformation(body:global.Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.WipeManagedAppRegistrationsByDeviceTagPostRequestBody; requestConfiguration?:Action<RequestConfiguration<DefaultQueryParameters>>):RequestInformation
 Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.wipeManagedAppRegistrationsByDeviceTagRequestBuilder::|public|WithUrl(rawUrl:string):global.Microsoft.Graph.Me.WipeManagedAppRegistrationsByDeviceTag.WipeManagedAppRegistrationsByDeviceTagRequestBuilder
+Microsoft.Graph.Models.a2aAuthorization::|public|AdditionalData:IDictionary<string, object>
+Microsoft.Graph.Models.a2aAuthorization::|public|BackingStore:IBackingStore
+Microsoft.Graph.Models.a2aAuthorization::|public|constructor():void
+Microsoft.Graph.Models.a2aAuthorization::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Graph.Models.a2aAuthorization::|public|OdataType:string
+Microsoft.Graph.Models.a2aAuthorization::|public|ReferenceId:string
+Microsoft.Graph.Models.a2aAuthorization::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Graph.Models.a2aAuthorization::|public|Type:global.Microsoft.Graph.Models.A2aAuthorizationType?
+Microsoft.Graph.Models.a2aAuthorization::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Graph.Models.A2aAuthorization
+Microsoft.Graph.Models.a2aAuthorizationType::0000-none
+Microsoft.Graph.Models.a2aAuthorizationType::0001-oAuthPluginVault
+Microsoft.Graph.Models.a2aAuthorizationType::0002-apiKeyPluginVault
+Microsoft.Graph.Models.a2aAuthorizationType::0003-dynamicClientRegistration
+Microsoft.Graph.Models.a2aAuthorizationType::0004-connectionVault
+Microsoft.Graph.Models.a2aAuthorizationType::0005-unknownFutureValue
+Microsoft.Graph.Models.a2aAuthorization~~>IAdditionalDataHolder; IBackedModel; IParsable
 Microsoft.Graph.Models.aadUserConversationMember-->global.Microsoft.Graph.Models.ConversationMember
 Microsoft.Graph.Models.aadUserConversationMember::|public|constructor():void
 Microsoft.Graph.Models.aadUserConversationMember::|public|Email:string
@@ -109941,6 +109957,25 @@ Microsoft.Graph.Models.agentIdentityBlueprintPrincipal::|public|OdataType:string
 Microsoft.Graph.Models.agentIdentityBlueprintPrincipal::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Graph.Models.agentIdentityBlueprintPrincipal::|public|Sponsors:List<global.Microsoft.Graph.Models.DirectoryObject>
 Microsoft.Graph.Models.agentIdentityBlueprintPrincipal::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Graph.Models.AgentIdentityBlueprintPrincipal
+Microsoft.Graph.Models.agentRegistration-->global.Microsoft.Graph.Models.Entity
+Microsoft.Graph.Models.agentRegistration::|public|A2aAuthorization:global.Microsoft.Graph.Models.A2aAuthorization
+Microsoft.Graph.Models.agentRegistration::|public|AgentCard:UntypedNode
+Microsoft.Graph.Models.agentRegistration::|public|AgentIdentityBlueprintId:string
+Microsoft.Graph.Models.agentRegistration::|public|AgentIdentityId:string
+Microsoft.Graph.Models.agentRegistration::|public|CreatedBy:string
+Microsoft.Graph.Models.agentRegistration::|public|Description:string
+Microsoft.Graph.Models.agentRegistration::|public|DisplayName:string
+Microsoft.Graph.Models.agentRegistration::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Graph.Models.agentRegistration::|public|LastPublishedBy:string
+Microsoft.Graph.Models.agentRegistration::|public|ManagedByAppId:string
+Microsoft.Graph.Models.agentRegistration::|public|OdataType:string
+Microsoft.Graph.Models.agentRegistration::|public|OriginatingStore:string
+Microsoft.Graph.Models.agentRegistration::|public|OwnerIds:List<string>
+Microsoft.Graph.Models.agentRegistration::|public|Serialize(writer:ISerializationWriter):void
+Microsoft.Graph.Models.agentRegistration::|public|SourceAgentId:string
+Microsoft.Graph.Models.agentRegistration::|public|SourceCreatedDateTime:DateTimeOffset?
+Microsoft.Graph.Models.agentRegistration::|public|SourceLastModifiedDateTime:DateTimeOffset?
+Microsoft.Graph.Models.agentRegistration::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Graph.Models.AgentRegistration
 Microsoft.Graph.Models.agentUser-->global.Microsoft.Graph.Models.User
 Microsoft.Graph.Models.agentUser::|public|constructor():void
 Microsoft.Graph.Models.agentUser::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -114657,6 +114692,7 @@ Microsoft.Graph.Models.channelMembershipType::0000-standard
 Microsoft.Graph.Models.channelMembershipType::0001-private
 Microsoft.Graph.Models.channelMembershipType::0002-unknownFutureValue
 Microsoft.Graph.Models.channelMembershipType::0003-shared
+Microsoft.Graph.Models.channelMembershipType::0004-unTyped
 Microsoft.Graph.Models.channelMembersNotificationRecipient-->global.Microsoft.Graph.Models.TeamworkNotificationRecipient
 Microsoft.Graph.Models.channelMembersNotificationRecipient::|public|ChannelId:string
 Microsoft.Graph.Models.channelMembersNotificationRecipient::|public|constructor():void
@@ -116834,6 +116870,7 @@ Microsoft.Graph.Models.copilotPackageDetail::|public|AcquireUsersAndGroups:List<
 Microsoft.Graph.Models.copilotPackageDetail::|public|ActiveUsers:int?
 Microsoft.Graph.Models.copilotPackageDetail::|public|AllowedUsersAndGroups:List<global.Microsoft.Graph.Models.PackageAccessEntity>
 Microsoft.Graph.Models.copilotPackageDetail::|public|Categories:List<string>
+Microsoft.Graph.Models.copilotPackageDetail::|public|constructor():void
 Microsoft.Graph.Models.copilotPackageDetail::|public|ElementDetails:List<global.Microsoft.Graph.Models.PackageElementDetail>
 Microsoft.Graph.Models.copilotPackageDetail::|public|ExceptionRate:double?
 Microsoft.Graph.Models.copilotPackageDetail::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
@@ -116855,6 +116892,7 @@ Microsoft.Graph.Models.copilotPackageRequestInfo::|public|constructor():void
 Microsoft.Graph.Models.copilotPackageRequestInfo::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
 Microsoft.Graph.Models.copilotPackageRequestInfo::|public|Identifier:string
 Microsoft.Graph.Models.copilotPackageRequestInfo::|public|OdataType:string
+Microsoft.Graph.Models.copilotPackageRequestInfo::|public|PackageVersion:string
 Microsoft.Graph.Models.copilotPackageRequestInfo::|public|RequestedBy:global.Microsoft.Graph.Models.EmailAddress
 Microsoft.Graph.Models.copilotPackageRequestInfo::|public|RequestedDateTime:DateTimeOffset?
 Microsoft.Graph.Models.copilotPackageRequestInfo::|public|Serialize(writer:ISerializationWriter):void
@@ -122798,6 +122836,7 @@ Microsoft.Graph.Models.group::|public|IsManagementRestricted:bool?
 Microsoft.Graph.Models.group::|public|IsSubscribedByMail:bool?
 Microsoft.Graph.Models.group::|public|LicenseProcessingState:global.Microsoft.Graph.Models.LicenseProcessingState
 Microsoft.Graph.Models.group::|public|Mail:string
+Microsoft.Graph.Models.group::|public|MailboxId:string
 Microsoft.Graph.Models.group::|public|MailEnabled:bool?
 Microsoft.Graph.Models.group::|public|MailNickname:string
 Microsoft.Graph.Models.group::|public|MemberOf:List<global.Microsoft.Graph.Models.DirectoryObject>
@@ -179805,6 +179844,7 @@ Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostReq
 Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|public|constructor():void
 Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|public|Filter:string
 Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|public|GetFieldDeserializers():IDictionary<string, Action<IParseNode>>
+Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|public|OptimizedBrowse:bool?
 Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|public|OrderBy:global.Microsoft.Graph.Models.BrowseQueryOrder?
 Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|public|Serialize(writer:ISerializationWriter):void
 Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.browsePostRequestBody::|static|public|CreateFromDiscriminatorValue(parseNode:IParseNode):global.Microsoft.Graph.Solutions.BackupRestore.BrowseSessions.Item.Browse.BrowsePostRequestBody
