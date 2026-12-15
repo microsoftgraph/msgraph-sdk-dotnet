@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project does adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.13.0](https://github.com/microsoftgraph/msgraph-sdk-dotnet/compare/6.12.0...6.13.0) (2026-12-15)
+
+
+### Features
+
+* update v1.0 generated models and request builders ([#3257](https://github.com/microsoftgraph/msgraph-sdk-dotnet/issues/3257)) ([0d1a974](https://github.com/microsoftgraph/msgraph-sdk-dotnet/commit/0d1a9749f259ab0ca81f730093f7418a07c65c06))
+
 ## [6.12.0](https://github.com/microsoftgraph/msgraph-sdk-dotnet/compare/6.11.1...6.12.0) (2026-12-02)
 
 
