@@ -35,7 +35,7 @@ namespace Microsoft.Graph.Print.Shares.Item.Printer
         {
         }
         /// <summary>
-        /// The printer that this printer share is related to.
+        /// The printer associated with this printer share.
         /// </summary>
         /// <returns>A <see cref="global::Microsoft.Graph.Models.Printer"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -58,7 +58,7 @@ namespace Microsoft.Graph.Print.Shares.Item.Printer
             return await RequestAdapter.SendAsync<global::Microsoft.Graph.Models.Printer>(requestInfo, global::Microsoft.Graph.Models.Printer.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// The printer that this printer share is related to.
+        /// The printer associated with this printer share.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -86,7 +86,7 @@ namespace Microsoft.Graph.Print.Shares.Item.Printer
             return new global::Microsoft.Graph.Print.Shares.Item.Printer.PrinterRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// The printer that this printer share is related to.
+        /// The printer associated with this printer share.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PrinterRequestBuilderGetQueryParameters 

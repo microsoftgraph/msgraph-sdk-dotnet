@@ -13,6 +13,22 @@ namespace Microsoft.Graph.Models
     public partial class DeletedItemContainer : global::Microsoft.Graph.Models.Entity, IParsable
     #pragma warning restore CS1591
     {
+        /// <summary>A collection of soft-deleted lifecycle policies.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>? LifecyclePolicies
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>?>("lifecyclePolicies"); }
+            set { BackingStore?.Set("lifecyclePolicies", value); }
+        }
+#nullable restore
+#else
+        public List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy> LifecyclePolicies
+        {
+            get { return BackingStore?.Get<List<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>>("lifecyclePolicies"); }
+            set { BackingStore?.Set("lifecyclePolicies", value); }
+        }
+#endif
         /// <summary>Deleted workflows that end up in the deletedItemsContainer.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -47,6 +63,7 @@ namespace Microsoft.Graph.Models
         {
             return new Dictionary<string, Action<IParseNode>>(base.GetFieldDeserializers())
             {
+                { "lifecyclePolicies", n => { LifecyclePolicies = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>(global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "workflows", n => { Workflows = n.GetCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.Workflow>(global::Microsoft.Graph.Models.IdentityGovernance.Workflow.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
@@ -58,6 +75,7 @@ namespace Microsoft.Graph.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             base.Serialize(writer);
+            writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.LifecyclePolicy>("lifecyclePolicies", LifecyclePolicies);
             writer.WriteCollectionOfObjectValues<global::Microsoft.Graph.Models.IdentityGovernance.Workflow>("workflows", Workflows);
         }
     }

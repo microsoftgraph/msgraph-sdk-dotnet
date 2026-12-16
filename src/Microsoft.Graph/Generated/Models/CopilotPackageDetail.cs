@@ -110,7 +110,7 @@ namespace Microsoft.Graph.Models
             set { BackingStore?.Set("longDescription", value); }
         }
 #endif
-        /// <summary>Request metadata returned by an explicit opt-in package detail read. Null when not loaded.</summary>
+        /// <summary>Request metadata snapshot. Select exactly id and requestMetadata on a keyed package GET for metadata only, without Preview or acquisition. Authorization or load failures return an error, not a Preview fallback. Empty requests means metadata loaded with no matching requests. Other reads can return null when metadata is not loaded.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Microsoft.Graph.Models.CopilotPackageRequestMetadata? RequestMetadata
@@ -169,6 +169,13 @@ namespace Microsoft.Graph.Models
         {
             get { return BackingStore?.Get<int?>("totalSessions"); }
             set { BackingStore?.Set("totalSessions", value); }
+        }
+        /// <summary>
+        /// Instantiates a new <see cref="global::Microsoft.Graph.Models.CopilotPackageDetail"/> and sets the default values.
+        /// </summary>
+        public CopilotPackageDetail() : base()
+        {
+            OdataType = "#microsoft.graph.copilotPackageDetail";
         }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value

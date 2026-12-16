@@ -3,6 +3,7 @@
 using Microsoft.Graph.Models.ODataErrors;
 using Microsoft.Graph.Models;
 using Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.Copy;
+using Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.ImportMime;
 using Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.MessageRules;
 using Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.Messages;
 using Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.Move;
@@ -27,6 +28,11 @@ namespace Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item
         public global::Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.Copy.CopyRequestBuilder Copy
         {
             get => new global::Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.Copy.CopyRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to call the importMime method.</summary>
+        public global::Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.ImportMime.ImportMimeRequestBuilder ImportMime
+        {
+            get => new global::Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.ImportMime.ImportMimeRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Provides operations to manage the messageRules property of the microsoft.graph.mailFolder entity.</summary>
         public global::Microsoft.Graph.Users.Item.MailFolders.Item.ChildFolders.Item.MessageRules.MessageRulesRequestBuilder MessageRules

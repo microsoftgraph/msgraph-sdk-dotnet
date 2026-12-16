@@ -21,7 +21,7 @@ namespace Microsoft.Graph.Models.Security
         }
         /// <summary>Stores model information.</summary>
         public IBackingStore BackingStore { get; private set; }
-        /// <summary>The name of the property.</summary>
+        /// <summary>The column name that appears as a property in a result row.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name
@@ -53,7 +53,7 @@ namespace Microsoft.Graph.Models.Security
             set { BackingStore?.Set("@odata.type", value); }
         }
 #endif
-        /// <summary>The type of the property.</summary>
+        /// <summary>The data type of the result column.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Type

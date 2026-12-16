@@ -12,6 +12,10 @@ namespace Microsoft.Graph.Models
         #pragma warning disable CS1591
         SapIag,
         #pragma warning restore CS1591
+        [EnumMember(Value = "sapAc")]
+        #pragma warning disable CS1591
+        SapAc,
+        #pragma warning restore CS1591
         [EnumMember(Value = "unknownFutureValue")]
         #pragma warning disable CS1591
         UnknownFutureValue,

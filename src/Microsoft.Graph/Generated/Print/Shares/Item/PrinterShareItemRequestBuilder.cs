@@ -6,6 +6,7 @@ using Microsoft.Graph.Print.Shares.Item.AllowedGroups;
 using Microsoft.Graph.Print.Shares.Item.AllowedUsers;
 using Microsoft.Graph.Print.Shares.Item.Jobs;
 using Microsoft.Graph.Print.Shares.Item.Printer;
+using Microsoft.Graph.Print.Shares.Item.PullPrintPrinter;
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
@@ -41,6 +42,11 @@ namespace Microsoft.Graph.Print.Shares.Item
         public global::Microsoft.Graph.Print.Shares.Item.Printer.PrinterRequestBuilder Printer
         {
             get => new global::Microsoft.Graph.Print.Shares.Item.Printer.PrinterRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Provides operations to manage the pullPrintPrinter property of the microsoft.graph.printerShare entity.</summary>
+        public global::Microsoft.Graph.Print.Shares.Item.PullPrintPrinter.PullPrintPrinterRequestBuilder PullPrintPrinter
+        {
+            get => new global::Microsoft.Graph.Print.Shares.Item.PullPrintPrinter.PullPrintPrinterRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Microsoft.Graph.Print.Shares.Item.PrinterShareItemRequestBuilder"/> and sets the default values.
